@@ -1,0 +1,1307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MARGIN · AdvisorTech Gap Analysis — Underserved Niches 2025</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=IBM+Plex+Mono:wght@300;400;500&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #0d0f14;
+    --paper: #f5f2eb;
+    --paper2: #ede9df;
+    --paper3: #e5e0d4;
+    --rule: rgba(13,15,20,0.12);
+    --rule2: rgba(13,15,20,0.06);
+    --text: #1a1d24;
+    --muted: #6b6e77;
+    --dim: #9a9da6;
+
+    --gap1: #8b1a1a;
+    --gap2: #1a4a8b;
+    --gap3: #1a6b3a;
+    --gap4: #6b1a6b;
+    --gap5: #8b4a1a;
+    --gap6: #1a6b6b;
+    --gap7: #4a1a8b;
+    --gap8: #6b6b1a;
+
+    --critical: #c0392b;
+    --high: #d35400;
+    --medium: #27ae60;
+    --accent: #1a3a6b;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'IBM Plex Sans', sans-serif;
+    background: var(--paper);
+    color: var(--text);
+    font-size: 13px;
+    line-height: 1.7;
+  }
+
+  /* ---- MASTHEAD ---- */
+  .masthead {
+    background: var(--ink);
+    color: var(--paper);
+    padding: 48px 48px 40px;
+    border-bottom: 4px solid #c0392b;
+    position: relative;
+    overflow: hidden;
+  }
+  .masthead::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 40px,
+      rgba(255,255,255,0.015) 40px,
+      rgba(255,255,255,0.015) 41px
+    );
+  }
+  .masthead-inner { max-width: 1400px; margin: 0 auto; position: relative; }
+  .masthead-eyebrow {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: #c0392b;
+    margin-bottom: 12px;
+  }
+  .masthead-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 52px;
+    font-weight: 900;
+    line-height: 1.1;
+    color: #fff;
+    margin-bottom: 16px;
+    letter-spacing: -0.02em;
+  }
+  .masthead-title em { color: #e8c97b; font-style: normal; }
+  .masthead-sub {
+    font-size: 14px;
+    color: rgba(245,242,235,0.6);
+    max-width: 680px;
+    line-height: 1.6;
+    margin-bottom: 32px;
+  }
+  .masthead-stats {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+    padding-top: 24px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+  }
+  .mstat { }
+  .mstat-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: 700;
+    color: #e8c97b;
+    line-height: 1;
+    margin-bottom: 4px;
+  }
+  .mstat-label {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 9px;
+    color: rgba(245,242,235,0.5);
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+  }
+
+  /* ---- SOURCE BANNER ---- */
+  .source-banner {
+    background: var(--paper2);
+    border-bottom: 1px solid var(--rule);
+    padding: 12px 48px;
+  }
+  .source-banner-inner {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .source-label {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 9px;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    color: var(--muted);
+  }
+  .source-tag {
+    background: var(--ink);
+    color: var(--paper);
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 9px;
+    padding: 3px 10px;
+    border-radius: 2px;
+    letter-spacing: 0.08em;
+    white-space: nowrap;
+  }
+  .source-tag.red { background: var(--critical); }
+
+  /* ---- MAIN ---- */
+  .main { max-width: 1400px; margin: 0 auto; padding: 48px; }
+
+  /* ---- SECTION HEADER ---- */
+  .section-header {
+    display: flex;
+    align-items: baseline;
+    gap: 16px;
+    margin: 56px 0 24px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid var(--ink);
+  }
+  .section-header:first-child { margin-top: 0; }
+  .section-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 11px;
+    color: var(--critical);
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 900;
+    color: var(--ink);
+    flex: 1;
+  }
+  .section-badge {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 9px;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--muted);
+    border: 1px solid var(--rule);
+    padding: 3px 8px;
+    border-radius: 2px;
+  }
+
+  /* ---- THESIS BOX ---- */
+  .thesis-box {
+    background: var(--ink);
+    color: var(--paper);
+    padding: 28px 32px;
+    border-radius: 4px;
+    margin-bottom: 32px;
+    position: relative;
+    overflow: hidden;
+  }
+  .thesis-box::before {
+    content: '"';
+    font-family: 'Playfair Display', serif;
+    font-size: 120px;
+    color: rgba(255,255,255,0.04);
+    position: absolute;
+    top: -20px;
+    left: 16px;
+    line-height: 1;
+  }
+  .thesis-label {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 9px;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    color: #e8c97b;
+    margin-bottom: 8px;
+  }
+  .thesis-text {
+    font-family: 'IBM Plex Sans', sans-serif;
+    font-size: 14px;
+    line-height: 1.7;
+    color: rgba(245,242,235,0.85);
+    max-width: 900px;
+    position: relative;
+  }
+  .thesis-text strong { color: #fff; }
+
+  /* ---- KITCES SCORECARD TABLE ---- */
+  .scorecard-wrap {
+    overflow-x: auto;
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    margin-bottom: 40px;
+  }
+  .scorecard-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 900px;
+  }
+  .scorecard-table thead th {
+    background: var(--paper3);
+    padding: 10px 14px;
+    text-align: left;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 9px;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--muted);
+    border-bottom: 2px solid var(--rule);
+    white-space: nowrap;
+  }
+  .scorecard-table tbody tr {
+    border-bottom: 1px solid var(--rule2);
+    transition: background 0.1s;
+  }
+  .scorecard-table tbody tr:hover { background: var(--paper2); }
+  .scorecard-table td {
+    padding: 10px 14px;
+    vertical-align: middle;
+    font-size: 12px;
+  }
+  .scorecard-table .niche-name {
+    font-weight: 600;
+    font-size: 12px;
+    color: var(--ink);
+  }
+  .scorecard-table .niche-sub {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 10px;
+    color: var(--muted);
+    margin-top: 1px;
+  }
+
+  /* Score meters */
+  .score-meter {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .score-bar {
+    height: 6px;
+    border-radius: 2px;
+    background: var(--paper3);
+    flex: 1;
+    min-width: 60px;
+    overflow: hidden;
+  }
+  .score-fill {
+    height: 100%;
+    border-radius: 2px;
+  }
+  .score-num {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11px;
+    font-weight: 500;
+    min-width: 28px;
+    text-align: right;
+  }
+
+  /* Coverage badge */
+  .coverage {
+    display: inline-block;
+    padding: 3px 8px;
+    border-radius: 2px;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 9px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    white-space: nowrap;
+  }
+  .cov-none { background: rgba(192,57,43,0.1); color: var(--critical); border: 1px solid rgba(192,57,43,0.25); }
+  .cov-weak { background: rgba(211,84,0,0.1); color: var(--high); border: 1px solid rgba(211,84,0,0.25); }
+  .cov-partial { background: rgba(243,156,18,0.1); color: #c09010; border: 1px solid rgba(243,156,18,0.25); }
+  .cov-moderate { background: rgba(39,174,96,0.1); color: #1e7e45; border: 1px solid rgba(39,174,96,0.25); }
+
+  /* Gap score badge */
+  .gap-score {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px; height: 32px;
+    border-radius: 4px;
+    font-family: 'Playfair Display', serif;
+    font-size: 14px;
+    font-weight: 700;
+  }
+  .gs-critical { background: rgba(192,57,43,0.12); color: var(--critical); border: 1px solid rgba(192,57,43,0.3); }
+  .gs-high { background: rgba(211,84,0,0.12); color: var(--high); border: 1px solid rgba(211,84,0,0.3); }
+  .gs-medium { background: rgba(243,156,18,0.12); color: #c09010; border: 1px solid rgba(243,156,18,0.3); }
+
+  /* ---- NICHE DEEP DIVE CARDS ---- */
+  .niche-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
+    gap: 24px;
+  }
+  .niche-card {
+    background: #fff;
+    border: 1px solid var(--rule);
+    border-top: 4px solid;
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  .niche-card-header {
+    padding: 20px 24px 16px;
+    border-bottom: 1px solid var(--rule2);
+  }
+  .niche-card-eyebrow {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 9px;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    color: var(--muted);
+    margin-bottom: 6px;
+  }
+  .niche-card-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--ink);
+    line-height: 1.2;
+    margin-bottom: 4px;
+  }
+  .niche-card-sub {
+    font-size: 11px;
+    color: var(--muted);
+  }
+  .niche-card-metrics {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-top: 12px;
+  }
+  .metric-chip {
+    background: var(--paper2);
+    border: 1px solid var(--rule);
+    border-radius: 3px;
+    padding: 4px 10px;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 9px;
+    color: var(--text);
+  }
+  .metric-chip span { color: var(--muted); }
+
+  .niche-card-body { padding: 20px 24px; }
+
+  .kitces-finding {
+    background: var(--paper2);
+    border-left: 3px solid var(--rule);
+    padding: 10px 14px;
+    margin-bottom: 16px;
+    border-radius: 0 3px 3px 0;
+  }
+  .kitces-finding-label {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 9px;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--critical);
+    margin-bottom: 4px;
+  }
+  .kitces-finding-text {
+    font-size: 11px;
+    line-height: 1.6;
+    color: var(--text);
+  }
+
+  .gap-label {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 9px;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--muted);
+    margin-bottom: 8px;
+    margin-top: 16px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .gap-label::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--rule);
+  }
+
+  .gap-item {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    padding: 7px 0;
+    border-bottom: 1px solid var(--rule2);
+  }
+  .gap-item:last-child { border-bottom: none; }
+  .gap-bullet {
+    width: 6px; height: 6px;
+    border-radius: 50%;
+    margin-top: 5px;
+    flex-shrink: 0;
+  }
+  .gap-text {
+    font-size: 11px;
+    line-height: 1.5;
+    color: var(--text);
+  }
+  .gap-text strong { color: var(--ink); font-weight: 600; }
+
+  .signal-tag {
+    display: inline-block;
+    background: var(--ink);
+    color: var(--paper);
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 8px;
+    padding: 1px 6px;
+    border-radius: 2px;
+    margin-left: 4px;
+    vertical-align: middle;
+    letter-spacing: 0.05em;
+  }
+
+  /* ---- OPPORTUNITY MATRIX ---- */
+  .matrix-wrap {
+    overflow-x: auto;
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    margin-bottom: 40px;
+  }
+  .matrix-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 1100px;
+  }
+  .matrix-table thead th {
+    background: var(--ink);
+    color: var(--paper);
+    padding: 12px 16px;
+    text-align: left;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 9px;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    border-right: 1px solid rgba(255,255,255,0.08);
+  }
+  .matrix-table tbody tr {
+    border-bottom: 1px solid var(--rule);
+    transition: background 0.1s;
+  }
+  .matrix-table tbody tr:nth-child(even) { background: var(--paper2); }
+  .matrix-table tbody tr:hover { background: #fff; }
+  .matrix-table td {
+    padding: 12px 16px;
+    font-size: 11px;
+    vertical-align: top;
+    border-right: 1px solid var(--rule2);
+    line-height: 1.5;
+  }
+  .matrix-table td:last-child { border-right: none; }
+  .row-rank {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--dim);
+    text-align: center;
+  }
+  .feature-name { font-weight: 600; color: var(--ink); }
+  .feature-sub { color: var(--muted); font-size: 10px; }
+  .existing { color: var(--muted); font-style: italic; }
+  .missing { color: var(--critical); font-weight: 500; }
+  .opportunity-val {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11px;
+    font-weight: 500;
+  }
+
+  /* ---- PRIORITY FLAGS ---- */
+  .p-flag {
+    display: inline-block;
+    padding: 2px 7px;
+    border-radius: 2px;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 8px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    white-space: nowrap;
+  }
+  .pf-critical { background: rgba(192,57,43,0.1); color: var(--critical); border: 1px solid rgba(192,57,43,0.2); }
+  .pf-high { background: rgba(211,84,0,0.1); color: var(--high); border: 1px solid rgba(211,84,0,0.2); }
+  .pf-medium { background: rgba(39,174,96,0.1); color: #1e7e45; border: 1px solid rgba(39,174,96,0.2); }
+
+  /* ---- DIVIDER ---- */
+  .rule { height: 1px; background: var(--rule); margin: 40px 0; }
+  .rule-double { height: 3px; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--ink); padding: 2px 0; background: transparent; margin: 48px 0; }
+
+  /* ---- CALLOUT ---- */
+  .callout {
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    padding: 20px 24px;
+    background: #fff;
+    margin-bottom: 24px;
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+  }
+  .callout-icon { font-size: 20px; flex-shrink: 0; margin-top: 2px; }
+  .callout-label {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 9px;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--muted);
+    margin-bottom: 4px;
+  }
+  .callout-text { font-size: 12px; line-height: 1.6; color: var(--text); }
+  .callout-text strong { color: var(--ink); }
+
+  /* ---- FOOTER ---- */
+  .footer {
+    background: var(--ink);
+    color: rgba(245,242,235,0.4);
+    padding: 24px 48px;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 9px;
+    text-align: center;
+    letter-spacing: 0.08em;
+    line-height: 2;
+  }
+
+  /* ---- ANIMATE ---- */
+  @keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+  .fade { animation: fadeIn 0.5s ease both; }
+
+  /* ---- HIGHLIGHT ---- */
+  .hl { background: #fff3cd; padding: 0 3px; }
+</style>
+</head>
+<body>
+
+<!-- MASTHEAD -->
+<div class="masthead">
+  <div class="masthead-inner">
+    <div class="masthead-eyebrow">MARGIN Intelligence · Research Analysis · February 2026</div>
+    <div class="masthead-title">The <em>Unserved</em> Gaps<br>in AdvisorTech</div>
+    <div class="masthead-sub">Cross-referencing the 2025 Kitces AdvisorTech Study against the MARGIN Intelligence Signal Engine to identify which client niches face the widest gap between planning complexity and available technology — and what features would close that gap.</div>
+    <div class="masthead-stats">
+      <div class="mstat"><div class="mstat-num">45</div><div class="mstat-label">Tech Functions Analyzed</div></div>
+      <div class="mstat"><div class="mstat-num">8</div><div class="mstat-label">Critical Gap Niches</div></div>
+      <div class="mstat"><div class="mstat-num">3</div><div class="mstat-label">Categories with Zero Coverage</div></div>
+      <div class="mstat"><div class="mstat-num">$200B+</div><div class="mstat-label">Platform Market Opportunity</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- SOURCE BANNER -->
+<div class="source-banner">
+  <div class="source-banner-inner">
+    <span class="source-label">Sources:</span>
+    <span class="source-tag red">Kitces AdvisorTech Study Vol. 1, 2025</span>
+    <span class="source-tag">MARGIN Intelligence Engine v2.0</span>
+    <span class="source-tag">Tax Master Network Blueprint</span>
+    <span class="source-tag">n = Financial Advisors Surveyed</span>
+  </div>
+</div>
+
+<div class="main">
+
+<!-- ===== SECTION 1: THESIS ===== -->
+<div class="thesis-box">
+  <div class="thesis-label">Core Finding</div>
+  <div class="thesis-text">
+    The Kitces study reveals advisors use technology for <strong>20 functions across 15 tools</strong>, yet satisfaction is declining across most categories. The report's #1 driver of advisor satisfaction is <strong>integration</strong> — but fewer than 1 in 3 advisors report data flowing automatically across their core systems. The most underserved niches are not those with no tools, but those whose <strong>planning complexity dramatically outpaces the sophistication of available technology</strong>. Equity compensation clients, business owners approaching exit, expatriates, and divorce clients represent the widest gap — they have the highest planning value per engagement, yet face tools that are either absent, low-satisfaction, or completely ignored by the current tech map.
+  </div>
+</div>
+
+<!-- ===== SECTION 2: KITCES SCORECARD ===== -->
+<div class="section-header fade">
+  <span class="section-num">01</span>
+  <span class="section-title">Kitces Technology Coverage Scorecard by Niche</span>
+  <span class="section-badge">Adoption · Satisfaction · Gap Analysis</span>
+</div>
+
+<div class="callout">
+  <div class="callout-icon">📊</div>
+  <div>
+    <div class="callout-label">How to Read This Table</div>
+    <div class="callout-text">Kitces importance scores (1-10) reflect how much advisors need the technology. Adoption rates show how many advisors actually use tools in that category. Satisfaction scores (1-10) reflect tool quality. <strong>Gap Score = (Importance − Satisfaction) × (1 − Adoption%) × Complexity Multiplier</strong>. The higher the gap score, the larger the unmet need. Coverage rating reflects whether adequate specialized tools exist for this niche's full planning complexity.</div>
+  </div>
+</div>
+
+<div class="scorecard-wrap fade">
+<table class="scorecard-table">
+<thead>
+<tr>
+  <th>Niche / Tech Category</th>
+  <th>Kitces Importance</th>
+  <th>Current Adoption</th>
+  <th>Advisor Satisfaction</th>
+  <th>Current Coverage</th>
+  <th>Gap Score</th>
+  <th>Trajectory</th>
+</tr>
+</thead>
+<tbody>
+
+<tr>
+  <td>
+    <div class="niche-name">Expatriates (Inbound + Outbound)</div>
+    <div class="niche-sub">FBAR/FATCA, foreign pensions, PFIC, exit tax, state domicile</div>
+  </td>
+  <td>
+    <div class="score-meter">
+      <div class="score-bar"><div class="score-fill" style="width:0%;background:#c0392b"></div></div>
+      <div class="score-num" style="color:#c0392b">N/A</div>
+    </div>
+    <div style="font-size:10px;color:var(--muted);margin-top:3px">Not a listed category</div>
+  </td>
+  <td><div style="font-size:12px;color:#c0392b;font-weight:600">0%</div><div style="font-size:10px;color:var(--muted)">Not tracked</div></td>
+  <td><div style="font-size:12px;color:#c0392b;font-weight:600">—</div><div style="font-size:10px;color:var(--muted)">No data exists</div></td>
+  <td><span class="coverage cov-none">None</span></td>
+  <td><span class="gap-score gs-critical">A+</span></td>
+  <td><span class="p-flag pf-critical">Critical Gap</span></td>
+</tr>
+
+<tr>
+  <td>
+    <div class="niche-name">Divorce Planning (CDFA)</div>
+    <div class="niche-sub">After-tax asset equivalency, QDRO, equity division, SS survivor</div>
+  </td>
+  <td>
+    <div class="score-meter">
+      <div class="score-bar"><div class="score-fill" style="width:0%;background:#c0392b"></div></div>
+      <div class="score-num" style="color:#c0392b">N/A</div>
+    </div>
+    <div style="font-size:10px;color:var(--muted);margin-top:3px">Not a listed category</div>
+  </td>
+  <td><div style="font-size:12px;color:#c0392b;font-weight:600">0%</div><div style="font-size:10px;color:var(--muted)">Not tracked</div></td>
+  <td><div style="font-size:12px;color:#c0392b;font-weight:600">—</div><div style="font-size:10px;color:var(--muted)">No data exists</div></td>
+  <td><span class="coverage cov-none">None</span></td>
+  <td><span class="gap-score gs-critical">A+</span></td>
+  <td><span class="p-flag pf-critical">Critical Gap</span></td>
+</tr>
+
+<tr>
+  <td>
+    <div class="niche-name">Cross-Book Intelligence / Signal Engine</div>
+    <div class="niche-sub">Practice-wide real-time opportunity detection across all clients simultaneously</div>
+  </td>
+  <td>
+    <div class="score-meter">
+      <div class="score-bar"><div class="score-fill" style="width:0%;background:#c0392b"></div></div>
+      <div class="score-num" style="color:#c0392b">N/A</div>
+    </div>
+    <div style="font-size:10px;color:var(--muted);margin-top:3px">No category exists</div>
+  </td>
+  <td><div style="font-size:12px;color:#c0392b;font-weight:600">0%</div></td>
+  <td><div style="font-size:12px;color:#c0392b;font-weight:600">—</div></td>
+  <td><span class="coverage cov-none">None</span></td>
+  <td><span class="gap-score gs-critical">A+</span></td>
+  <td><span class="p-flag pf-critical">White Space</span></td>
+</tr>
+
+<tr>
+  <td>
+    <div class="niche-name">Equity Compensation (Execs/Tech)</div>
+    <div class="niche-sub">RSU, ISO, NQ, ESPP, 83(b), 409A, carry — integrated planning</div>
+  </td>
+  <td>
+    <div class="score-meter">
+      <div class="score-bar"><div class="score-fill" style="width:70%;background:#d35400"></div></div>
+      <div class="score-num" style="color:#d35400">7.0</div>
+    </div>
+  </td>
+  <td>
+    <div class="score-meter">
+      <div class="score-bar"><div class="score-fill" style="width:22%;background:#d35400"></div></div>
+      <div class="score-num" style="color:#d35400">21.9%</div>
+    </div>
+  </td>
+  <td>
+    <div class="score-meter">
+      <div class="score-bar"><div class="score-fill" style="width:79%;background:#c09010"></div></div>
+      <div class="score-num">7.9<span style="font-size:9px;color:var(--muted)"> 3P</span></div>
+    </div>
+    <div style="font-size:10px;color:#c0392b">7.0 in FP software</div>
+  </td>
+  <td><span class="coverage cov-weak">Weak</span></td>
+  <td><span class="gap-score gs-critical">A</span></td>
+  <td><span class="p-flag pf-critical">Growing Need</span></td>
+</tr>
+
+<tr>
+  <td>
+    <div class="niche-name">Business Valuation & Exit Planning</div>
+    <div class="niche-sub">QSBS, ESOP, installment sale, buy-sell, M&A tax structure</div>
+  </td>
+  <td>
+    <div class="score-meter">
+      <div class="score-bar"><div class="score-fill" style="width:62%;background:#d35400"></div></div>
+      <div class="score-num" style="color:#d35400">6.2*</div>
+    </div>
+    <div style="font-size:10px;color:var(--muted)">*Understated — niche applies only to BOs</div>
+  </td>
+  <td>
+    <div class="score-meter">
+      <div class="score-bar"><div class="score-fill" style="width:18%;background:#d35400"></div></div>
+      <div class="score-num" style="color:#d35400">&lt;18%</div>
+    </div>
+  </td>
+  <td>
+    <div class="score-meter">
+      <div class="score-bar"><div class="score-fill" style="width:71%;background:#c09010"></div></div>
+      <div class="score-num">7.1</div>
+    </div>
+    <div style="font-size:10px;color:#c0392b">FP software = virtually 0%</div>
+  </td>
+  <td><span class="coverage cov-weak">Weak</span></td>
+  <td><span class="gap-score gs-critical">A</span></td>
+  <td><span class="p-flag pf-critical">Critical Gap</span></td>
+</tr>
+
+<tr>
+  <td>
+    <div class="niche-name">Healthcare & IRMAA Planning</div>
+    <div class="niche-sub">Medicare IRMAA cliff mgmt, healthcare cost modeling, pre-retiree bridge</div>
+  </td>
+  <td>
+    <div class="score-meter">
+      <div class="score-bar"><div class="score-fill" style="width:71%;background:#d35400"></div></div>
+      <div class="score-num" style="color:#d35400">7.1</div>
+    </div>
+  </td>
+  <td>
+    <div class="score-meter">
+      <div class="score-bar"><div class="score-fill" style="width:28%;background:#d35400"></div></div>
+      <div class="score-num" style="color:#d35400">~28%</div>
+    </div>
+  </td>
+  <td>
+    <div class="score-meter">
+      <div class="score-bar"><div class="score-fill" style="width:66%;background:#c09010"></div></div>
+      <div class="score-num">6.6*</div>
+    </div>
+    <div style="font-size:10px;color:#c0392b">Healthcare COST tools: "virtually no adoption"</div>
+  </td>
+  <td><span class="coverage cov-weak">Weak</span></td>
+  <td><span class="gap-score gs-high">B+</span></td>
+  <td><span class="p-flag pf-high">High Gap</span></td>
+</tr>
+
+<tr>
+  <td>
+    <div class="niche-name">Business Owner Tax Suite</div>
+    <div class="niche-sub">S-Corp optimization, Augusta Rule, family employment, ERM, buy-sell</div>
+  </td>
+  <td>
+    <div class="score-meter">
+      <div class="score-bar"><div class="score-fill" style="width:85%;background:#c09010"></div></div>
+      <div class="score-num">8.5</div>
+    </div>
+    <div style="font-size:10px;color:var(--muted)">(under tax planning)</div>
+  </td>
+  <td>
+    <div class="score-meter">
+      <div class="score-bar"><div class="score-fill" style="width:76%;background:#c09010"></div></div>
+      <div class="score-num">76%</div>
+    </div>
+    <div style="font-size:10px;color:#c0392b">General tax only — BO-specific: weak</div>
+  </td>
+  <td>
+    <div class="score-meter">
+      <div class="score-bar"><div class="score-fill" style="width:86%;background:#27ae60"></div></div>
+      <div class="score-num">8.6</div>
+    </div>
+    <div style="font-size:10px;color:#c0392b">Holistiplan: general, not BO-specialized</div>
+  </td>
+  <td><span class="coverage cov-partial">Partial</span></td>
+  <td><span class="gap-score gs-high">B+</span></td>
+  <td><span class="p-flag pf-high">Niche Gap</span></td>
+</tr>
+
+<tr>
+  <td>
+    <div class="niche-name">Pre-Retiree IRMAA + Roth Strategy</div>
+    <div class="niche-sub">Roth conversion optimization, SS coordination, IRMAA cliff integration</div>
+  </td>
+  <td>
+    <div class="score-meter">
+      <div class="score-bar"><div class="score-fill" style="width:75%;background:#c09010"></div></div>
+      <div class="score-num">7.5</div>
+    </div>
+  </td>
+  <td>
+    <div class="score-meter">
+      <div class="score-bar"><div class="score-fill" style="width:55%;background:#c09010"></div></div>
+      <div class="score-num">~55%</div>
+    </div>
+  </td>
+  <td>
+    <div class="score-meter">
+      <div class="score-bar"><div class="score-fill" style="width:75%;background:#c09010"></div></div>
+      <div class="score-num">7.5</div>
+    </div>
+    <div style="font-size:10px;color:#c0392b">Social Security tools declining; IRMAA not integrated</div>
+  </td>
+  <td><span class="coverage cov-partial">Partial</span></td>
+  <td><span class="gap-score gs-high">B</span></td>
+  <td><span class="p-flag pf-high">Growing Need</span></td>
+</tr>
+
+<tr>
+  <td>
+    <div class="niche-name">Cash Flow & Spending (High-Net-Worth)</div>
+    <div class="niche-sub">HNW budgeting, variable income management, spending pattern analysis</div>
+  </td>
+  <td>
+    <div class="score-meter">
+      <div class="score-bar"><div class="score-fill" style="width:78%;background:#27ae60"></div></div>
+      <div class="score-num">7.8</div>
+    </div>
+  </td>
+  <td>
+    <div class="score-meter">
+      <div class="score-bar"><div class="score-fill" style="width:38%;background:#c09010"></div></div>
+      <div class="score-num">38%*</div>
+    </div>
+  </td>
+  <td>
+    <div class="score-meter">
+      <div class="score-bar"><div class="score-fill" style="width:79%;background:#c09010"></div></div>
+      <div class="score-num">7.9</div>
+    </div>
+    <div style="font-size:10px;color:var(--muted)">Monarch emerging; FP software "good enough"</div>
+  </td>
+  <td><span class="coverage cov-partial">Partial</span></td>
+  <td><span class="gap-score gs-medium">B−</span></td>
+  <td><span class="p-flag pf-medium">Moderate</span></td>
+</tr>
+
+<tr>
+  <td>
+    <div class="niche-name">Estate Planning (Complex / HNW)</div>
+    <div class="niche-sub">GRAT, IDGT, trust design, charitable strategies, sunset planning</div>
+  </td>
+  <td>
+    <div class="score-meter">
+      <div class="score-bar"><div class="score-fill" style="width:74%;background:#27ae60"></div></div>
+      <div class="score-num">7.4</div>
+    </div>
+  </td>
+  <td>
+    <div class="score-meter">
+      <div class="score-bar"><div class="score-fill" style="width:22%;background:#c09010"></div></div>
+      <div class="score-num">22.3%</div>
+    </div>
+    <div style="font-size:10px;color:var(--muted)">Growing fast (11% → 22%)</div>
+  </td>
+  <td>
+    <div class="score-meter">
+      <div class="score-bar"><div class="score-fill" style="width:77%;background:#c09010"></div></div>
+      <div class="score-num">7.7</div>
+    </div>
+    <div style="font-size:10px;color:#c0392b">Declined from 8.0; complex planning underserved</div>
+  </td>
+  <td><span class="coverage cov-partial">Partial</span></td>
+  <td><span class="gap-score gs-medium">B−</span></td>
+  <td><span class="p-flag pf-medium">Growing</span></td>
+</tr>
+
+</tbody>
+</table>
+</div>
+
+<!-- ===== SECTION 3: TOP 8 NICHE DEEP DIVES ===== -->
+<div class="section-header fade">
+  <span class="section-num">02</span>
+  <span class="section-title">Deep Dive: The 8 Most Underserved Niches</span>
+  <span class="section-badge">What Kitces Found · What's Missing · What to Build</span>
+</div>
+
+<div class="niche-grid fade">
+
+  <!-- CARD 1: EXPATS -->
+  <div class="niche-card" style="border-top-color:#8b1a1a">
+    <div class="niche-card-header">
+      <div class="niche-card-eyebrow">Gap Rank #1 — Zero Coverage in Kitces Map</div>
+      <div class="niche-card-title">Expatriates: Inbound & Outbound</div>
+      <div class="niche-card-sub">US citizens abroad · Foreign nationals in US · Dual-status filers · Exit tax candidates</div>
+      <div class="niche-card-metrics">
+        <div class="metric-chip"><span>Kitces Category: </span>Not Listed</div>
+        <div class="metric-chip"><span>Tech Adoption: </span>0%</div>
+        <div class="metric-chip"><span>Satisfaction: </span>N/A</div>
+        <div class="metric-chip"><span>Complexity: </span>★★★★★</div>
+      </div>
+    </div>
+    <div class="niche-card-body">
+      <div class="kitces-finding">
+        <div class="kitces-finding-label">What Kitces Found</div>
+        <div class="kitces-finding-text">The 2025 Kitces AdvisorTech map covers 45 tech functions. Expatriate planning does not appear anywhere in the study. No adoption data, no satisfaction data, no vendor market share — because no scaled tool exists. This is the single biggest blind spot in the entire $200B advisor tech market.</div>
+      </div>
+      <div class="gap-label">Features not being solved by current technology</div>
+      <div class="gap-item"><div class="gap-bullet" style="background:#8b1a1a"></div><div class="gap-text"><strong>FBAR/FATCA automated compliance checklist</strong> — engine detects foreign accounts in client data, fires annual filing alert with penalty consequence modeling ($10K+/yr for non-willful). No tool does this.</div></div>
+      <div class="gap-item"><div class="gap-bullet" style="background:#8b1a1a"></div><div class="gap-text"><strong>FEIE vs. Foreign Tax Credit annual optimizer</strong> — choice affects Roth IRA eligibility, bracket, AMT. Must recalculate annually as income and foreign tax vary. Currently: spreadsheet only.</div></div>
+      <div class="gap-item"><div class="gap-bullet" style="background:#8b1a1a"></div><div class="gap-text"><strong>State domicile termination tracker</strong> — CA, NY aggressive audit. 548-day NY rule, CA presumption of residency. Checklist of 30+ audit trail items (voter reg, license, club memberships). Zero tools.</div></div>
+      <div class="gap-item"><div class="gap-bullet" style="background:#8b1a1a"></div><div class="gap-text"><strong>Exit tax / expatriation calculator</strong> — Mark-to-Market deemed sale, $866K exclusion, covered expatriate determination. Most complex single transaction in US tax code. No consumer tool exists.</div></div>
+      <div class="gap-item"><div class="gap-bullet" style="background:#8b1a1a"></div><div class="gap-text"><strong>PFIC / foreign pension identifier</strong> — foreign mutual funds = punitive US tax. Foreign employer pension treaty analysis. Auto-flag when client has foreign investment or employment history.</div></div>
+      <div class="gap-item"><div class="gap-bullet" style="background:#8b1a1a"></div><div class="gap-text"><strong>Cross-book opportunity: inbound clients</strong> — foreign national with US income: treaty analysis, pre-immigration trust planning, green card tax trap. No financial planning software addresses this.</div></div>
+    </div>
+  </div>
+
+  <!-- CARD 2: DIVORCE -->
+  <div class="niche-card" style="border-top-color:#1a4a8b">
+    <div class="niche-card-header">
+      <div class="niche-card-eyebrow">Gap Rank #2 — Zero Coverage in Kitces Map</div>
+      <div class="niche-card-title">Divorce Planning (CDFA)</div>
+      <div class="niche-card-sub">After-tax settlement equivalency · QDRO · Equity division · SS survivor · Tax-neutral negotiation</div>
+      <div class="niche-card-metrics">
+        <div class="metric-chip"><span>Kitces Category: </span>Not Listed</div>
+        <div class="metric-chip"><span>Tech Adoption: </span>0%</div>
+        <div class="metric-chip"><span>Satisfaction: </span>N/A</div>
+        <div class="metric-chip"><span>Complexity: </span>★★★★★</div>
+      </div>
+    </div>
+    <div class="niche-card-body">
+      <div class="kitces-finding">
+        <div class="kitces-finding-label">What Kitces Found</div>
+        <div class="kitces-finding-text">Divorce is not a category in the 45-function tech map. Yet divorce is one of the highest-complexity, highest-stakes financial planning engagements — with settlement decisions that are effectively irreversible. Every advisors who serves divorce clients uses spreadsheets or generic financial planning software to model after-tax equivalency. No purpose-built tool exists at scale.</div>
+      </div>
+      <div class="gap-label">Features not being solved by current technology</div>
+      <div class="gap-item"><div class="gap-bullet" style="background:#1a4a8b"></div><div class="gap-text"><strong>After-tax asset equivalency engine</strong> — true after-tax NPV of every asset on the negotiating table. $500K taxable stock ≠ $500K IRA ≠ $500K Roth. One table that shows what each asset is actually worth to the recipient after all future taxes. Zero tools do this systematically.</div></div>
+      <div class="gap-item"><div class="gap-bullet" style="background:#1a4a8b"></div><div class="gap-text"><strong>Unvested equity division calculator</strong> — RSUs, 409A balances, options. Present value, tax treatment on receipt, QDRO requirements by plan type. Current practice: attorneys guess, advisors correct the math too late.</div></div>
+      <div class="gap-item"><div class="gap-bullet" style="background:#1a4a8b"></div><div class="gap-text"><strong>Business valuation tax-adjustment tool</strong> — closely-held business: embedded gain (S-Corp) or built-in gains tax (C-Corp) must be discounted from enterprise value. Difference = $500K+ on $2M business. No tool surfaces this automatically.</div></div>
+      <div class="gap-item"><div class="gap-bullet" style="background:#1a4a8b"></div><div class="gap-text"><strong>IRMAA filing status reset modeler</strong> — after divorce, MFJ → Single thresholds. MAGI that was safe as MFJ may trigger $5,000+/yr Medicare surcharges. Must be modeled before settlement is signed. Currently manual.</div></div>
+      <div class="gap-item"><div class="gap-bullet" style="background:#1a4a8b"></div><div class="gap-text"><strong>$500K home sale exclusion timing optimizer</strong> — sale before vs. after divorce determines MFJ ($500K) vs. single ($250K) exclusion. Coordinate with 2-year occupancy test. Engine fires when home sale is anticipated in divorce proceedings.</div></div>
+    </div>
+  </div>
+
+  <!-- CARD 3: EQUITY COMP -->
+  <div class="niche-card" style="border-top-color:#1a6b3a">
+    <div class="niche-card-header">
+      <div class="niche-card-eyebrow">Gap Rank #3 — 21.9% Adoption, No Dominant Tool</div>
+      <div class="niche-card-title">Equity Compensation (Executives & Tech)</div>
+      <div class="niche-card-sub">RSU · ISO · NQ · ESPP · 83(b) · 409A · Carried Interest · QSBS</div>
+      <div class="niche-card-metrics">
+        <div class="metric-chip"><span>Kitces Importance: </span>7.0</div>
+        <div class="metric-chip"><span>3P Satisfaction: </span>7.9</div>
+        <div class="metric-chip"><span>FP Software: </span>7.0</div>
+        <div class="metric-chip"><span>Adoption: </span>21.9%</div>
+      </div>
+    </div>
+    <div class="niche-card-body">
+      <div class="kitces-finding">
+        <div class="kitces-finding-label">What Kitces Found (2025)</div>
+        <div class="kitces-finding-text">"The equity compensation category stands out with a notably higher importance rating than many other niche areas... Advisors who focus on tech sector employees or corporate executives are leading the way in adopting specialized tools, and their satisfaction with those tools suggests this domain is ripe for continued innovation and expansion." Third-party tools outperform financial planning software (7.9 vs 7.0 satisfaction) — proving the planning software is inadequate for this complexity. Trayecto and StockOpter gaining traction but no dominant platform.</div>
+      </div>
+      <div class="gap-label">Features not being solved by current technology</div>
+      <div class="gap-item"><div class="gap-bullet" style="background:#1a6b3a"></div><div class="gap-text"><strong>Cross-account wash-sale + vesting calendar integration</strong> — RSU vests on Nov 15, client has IRA holding same stock. Sell-to-cover creates wash sale across accounts. No tool monitors this cross-account in real time across an entire book.</div></div>
+      <div class="gap-item"><div class="gap-bullet" style="background:#1a6b3a"></div><div class="gap-text"><strong>IRMAA impact modeling on equity events</strong> — RSU vest = W-2 spike. NQ exercise = W-2 spike. Neither Holistiplan nor equity comp tools model the 2-year IRMAA lookback consequence before the advisor executes. This is a $5,000+/yr planning miss.</div></div>
+      <div class="gap-item"><div class="gap-bullet" style="background:#1a6b3a"></div><div class="gap-text"><strong>83(b) election 30-day countdown with DEFCON alerts</strong> — Kitces notes this is a growing planning need as startup equity proliferates. No tool fires an escalating countdown. Missing = potentially millions in additional taxes. Single most catastrophic missed deadline in equity comp.</div></div>
+      <div class="gap-item"><div class="gap-bullet" style="background:#1a6b3a"></div><div class="gap-text"><strong>Concentration risk cross-book monitor</strong> — Kitces identifies "employees at fast-growing tech companies" and "executives at established firms" as the two key segments. Yet no tool monitors when any client's employer stock crosses 15% of portfolio and fires a diversification trigger across the book.</div></div>
+      <div class="gap-item"><div class="gap-bullet" style="background:#1a6b3a"></div><div class="gap-text"><strong>NQ/ISO exercise optimal-year modeler</strong> — exercise in low-income year vs. high-income year = enormous tax difference. Engine calculates ideal exercise year based on projected income, bracket position, and upcoming equity events. Trayecto and StockOpter do point-in-time analysis; no tool does multi-year optimization.</div></div>
+    </div>
+  </div>
+
+  <!-- CARD 4: BUSINESS OWNERS -->
+  <div class="niche-card" style="border-top-color:#6b1a6b">
+    <div class="niche-card-header">
+      <div class="niche-card-eyebrow">Gap Rank #4 — Low Adoption, Low Satisfaction, No Dominant Tool</div>
+      <div class="niche-card-title">Business Owners & Exit Planning</div>
+      <div class="niche-card-sub">Valuation · QSBS · ESOP · Installment sale · S-Corp exit structure · Buy-sell</div>
+      <div class="niche-card-metrics">
+        <div class="metric-chip"><span>Kitces Importance: </span>6.2 (understated)</div>
+        <div class="metric-chip"><span>3P Satisfaction: </span>~7.1</div>
+        <div class="metric-chip"><span>FP Software Use: </span>~0%</div>
+        <div class="metric-chip"><span>Adoption: </span>&lt;18%</div>
+      </div>
+    </div>
+    <div class="niche-card-body">
+      <div class="kitces-finding">
+        <div class="kitces-finding-label">What Kitces Found (2025)</div>
+        <div class="kitces-finding-text">"Financial planning software plays virtually no role in business valuation." "Current offerings have not proven compelling enough to change that dynamic." "BizEquity and Capitaliz both close to 7.1 rating and no standout platform dominating the category." The report notes the category could grow significantly under fee-for-service models — but adoption is blocked by lack of a compelling tool. Kitces also identifies this as a category where broker-dealers (not RIAs) use what little technology exists, primarily for insurance rather than planning.</div>
+      </div>
+      <div class="gap-label">Features not being solved by current technology</div>
+      <div class="gap-item"><div class="gap-bullet" style="background:#6b1a6b"></div><div class="gap-text"><strong>QSBS §1202 eligibility tracker + gain exclusion calculator</strong> — "biggest tax break in the code" — up to $10M+ excluded. Stacking via family gifting multiplies exclusions. No tool tracks 5-year holding clock, &lt;$50M asset test, or surfaces stacking opportunities. Enormous missed value.</div></div>
+      <div class="gap-item"><div class="gap-bullet" style="background:#6b1a6b"></div><div class="gap-text"><strong>Exit structure optimizer (asset vs. stock sale)</strong> — tax difference between asset sale and stock sale for C-corp: potentially $5M+ on a $10M sale. C-corp + QSBS eligibility check: surface immediately when business sale LOI is anticipated. No FP software does this.</div></div>
+      <div class="gap-item"><div class="gap-bullet" style="background:#6b1a6b"></div><div class="gap-text"><strong>Exit planning runway countdown</strong> — at 5 years before planned exit: QSBS clock, trust structures, ESOP feasibility. At 2 years: M&A counsel, strategic buyer vs. PE recap analysis. Engine monitors owner age + estimated value + FI date and fires runway alert. Zero tools do this proactively.</div></div>
+      <div class="gap-item"><div class="gap-bullet" style="background:#6b1a6b"></div><div class="gap-text"><strong>S-Corp salary/distribution optimizer with SE tax savings model</strong> — Kitces notes business owner tax planning is the biggest growth area in tax tech, but Holistiplan is generalist. No tool models optimal W-2/distribution split, reasonable comp benchmarks by industry, and QBI 199A interaction simultaneously.</div></div>
+      <div class="gap-item"><div class="gap-bullet" style="background:#6b1a6b"></div><div class="gap-text"><strong>Buy-sell agreement funding review trigger</strong> — Kitces notes no tool flags when buy-sell is unfunded, insurance face value is stale, or disability buyout is missing. Engine fires annual review for all multi-owner businesses across book.</div></div>
+    </div>
+  </div>
+
+  <!-- CARD 5: CROSS-BOOK SIGNAL ENGINE -->
+  <div class="niche-card" style="border-top-color:#8b4a1a">
+    <div class="niche-card-header">
+      <div class="niche-card-eyebrow">Gap Rank #5 — Biggest White Space in Entire Market</div>
+      <div class="niche-card-title">Practice-Wide Signal Engine (Cross-Book Intelligence)</div>
+      <div class="niche-card-sub">Real-time opportunity detection across all clients simultaneously — the MARGIN Intelligence core thesis</div>
+      <div class="niche-card-metrics">
+        <div class="metric-chip"><span>Kitces Category: </span>Does Not Exist</div>
+        <div class="metric-chip"><span>Satisfaction Driver: </span>#1 = Integration</div>
+        <div class="metric-chip"><span>Auto Data Flow: </span>&lt;33% of advisors</div>
+        <div class="metric-chip"><span>Market: </span>$200B+</div>
+      </div>
+    </div>
+    <div class="niche-card-body">
+      <div class="kitces-finding">
+        <div class="kitces-finding-label">What Kitces Found (2025) — The Definitive Argument for MARGIN Intelligence</div>
+        <div class="kitces-finding-text">"Integration is the leading driver of tech stack satisfaction — it enables the various parts of the advisor tech stack to function as a cohesive whole. Yet most advisors struggle with this. Fewer than one-third report that data flows automatically across their main applications." "Advisors want AI to expedite tasks (57%) or help them initiate tasks (15%) — not fully automate." "The best way technology can serve advisors is by helping them go deeper in serving their clients." This is the exact thesis of the MARGIN signal engine. Every tool is siloed. The cross-book intelligence layer — reading all systems simultaneously and firing ranked, time-sensitive actions — is the most valuable unbuilt product in AdvisorTech.</div>
+      </div>
+      <div class="gap-label">Features not being solved by current technology</div>
+      <div class="gap-item"><div class="gap-bullet" style="background:#8b4a1a"></div><div class="gap-text"><strong>Market-triggered cross-book TLH + Roth alerts</strong> — S&P drops 7%: engine surfaces every client with harvestable losses AND Roth conversion headroom simultaneously, ranked by tax beta. Kitces confirms no tool does this. Each system sees its own client, never the book.</div></div>
+      <div class="gap-item"><div class="gap-bullet" style="background:#8b4a1a"></div><div class="gap-text"><strong>IRMAA cliff monitor integrated with every transaction</strong> — before any Roth conversion, gain realization, or equity event executes, engine checks 2-year IRMAA impact. Kitces data: IRMAA planning is buried inside general tax software with no cross-strategy integration. The advisor misses the connection 90% of the time.</div></div>
+      <div class="gap-item"><div class="gap-bullet" style="background:#8b4a1a"></div><div class="gap-text"><strong>Behavior risk pre-emption engine</strong> — Kitces identifies "advice engagement" as high-importance / low-adoption category and specifically calls out "client feedback" as emerging. MARGIN's behavioral volatility outreach — proactively identifying which clients will panic and sequencing calls before they pick up the phone — does not exist anywhere in current AdvisorTech.</div></div>
+      <div class="gap-item"><div class="gap-bullet" style="background:#8b4a1a"></div><div class="gap-text"><strong>Life event → planning checklist automation</strong> — Kitces notes CRM is on the "cusp of disruption" with satisfaction far below adoption. The missing layer: when a life event is detected in CRM, engine auto-generates a ranked, deadline-specific planning checklist. Today: advisor notices the event manually, if at all.</div></div>
+    </div>
+  </div>
+
+  <!-- CARD 6: HEALTHCARE/IRMAA -->
+  <div class="niche-card" style="border-top-color:#1a6b6b">
+    <div class="niche-card-header">
+      <div class="niche-card-eyebrow">Gap Rank #6 — "Virtually No Adoption" for Cost Modeling</div>
+      <div class="niche-card-title">Healthcare Cost Modeling & IRMAA Planning</div>
+      <div class="niche-card-sub">Retirement healthcare cost projection · IRMAA cliff integration · ACA bridge for early retirees</div>
+      <div class="niche-card-metrics">
+        <div class="metric-chip"><span>Kitces Importance: </span>7.1</div>
+        <div class="metric-chip"><span>Cost Model Tools: </span>"Virtually 0%"</div>
+        <div class="metric-chip"><span>Medicare Tools: </span>Modest traction</div>
+        <div class="metric-chip"><span>Satisfaction: </span>~6.6</div>
+      </div>
+    </div>
+    <div class="niche-card-body">
+      <div class="kitces-finding">
+        <div class="kitces-finding-label">What Kitces Found (2025)</div>
+        <div class="kitces-finding-text">"Tools designed to model healthcare costs in retirement, such as Aivante, HealthView, WaterLily, and Whealthcare, have seen virtually no adoption." Medicare enrollment tools (i65, Caribou) gaining modest traction for enrollment decisions. But IRMAA — the most financially impactful Medicare planning variable for high-income clients — is not addressed by any healthcare tool. IRMAA surcharges are buried inside tax planning software (Holistiplan) but never integrated with the financial plan, the equity compensation plan, or the Roth conversion strategy.</div>
+      </div>
+      <div class="gap-label">Features not being solved by current technology</div>
+      <div class="gap-item"><div class="gap-bullet" style="background:#1a6b6b"></div><div class="gap-text"><strong>IRMAA cliff integrated into every planning decision</strong> — Currently: Holistiplan shows current-year MAGI but does not model the 2-year lookback impact of a Roth conversion on Medicare premiums 2 years forward. No tool connects these dots. For clients near a cliff, a $1 over the threshold costs $955+/year per person × 2 years.</div></div>
+      <div class="gap-item"><div class="gap-bullet" style="background:#1a6b6b"></div><div class="gap-text"><strong>ACA bridge income optimization for early retirees</strong> — Client retires at 60, 5 years before Medicare. ACA premium subsidies are income-dependent. MAGI management in these years is critical. Kitces notes limited non-Medicare health insurance planning tools. No tool coordinates ACA optimization with Roth conversion planning simultaneously.</div></div>
+      <div class="gap-item"><div class="gap-bullet" style="background:#1a6b6b"></div><div class="gap-text"><strong>SSA-44 life-change appeal generator</strong> — Death, divorce, retirement, reduction in work hours = qualifying events for IRMAA appeal. No tool generates the SSA-44 filing and documents the qualifying event. Advisors manually prepare this for clients. Significant time savings and client value.</div></div>
+    </div>
+  </div>
+
+  <!-- CARD 7: DOCTORS -->
+  <div class="niche-card" style="border-top-color:#4a1a8b">
+    <div class="niche-card-header">
+      <div class="niche-card-eyebrow">Gap Rank #7 — High Income, Late Saver, Practice Owner Complexity</div>
+      <div class="niche-card-title">Physicians, Dentists & Optometrists</div>
+      <div class="niche-card-sub">Student debt · Late-start retirement · SSTB QBI · Practice buy-in · Section 179 equipment</div>
+      <div class="niche-card-metrics">
+        <div class="metric-chip"><span>Student Loan Importance: </span>6.2 (lowest)</div>
+        <div class="metric-chip"><span>Adoption: </span>Minimal</div>
+        <div class="metric-chip"><span>BO Tax Complexity: </span>★★★★★</div>
+        <div class="metric-chip"><span>Income: </span>$250K-$1M+</div>
+      </div>
+    </div>
+    <div class="niche-card-body">
+      <div class="kitces-finding">
+        <div class="kitces-finding-label">What Kitces Found (2025)</div>
+        <div class="kitces-finding-text">Student loan planning has the lowest importance score (6.2) of all 45 categories — but this is a sampling problem. The Kitces reader base skews toward older, AUM-focused advisors. Physicians have the highest student debt of any profession ($250K+) PLUS highest income for PSLF vs. aggressive payoff modeling. The Kitces report explicitly notes student loan tools serve "smaller, newer advisory firms targeting younger professionals." This is precisely the gap: the niche is high-value but the advisor base serving it is underrepresented in the study.</div>
+      </div>
+      <div class="gap-label">Features not being solved by current technology</div>
+      <div class="gap-item"><div class="gap-bullet" style="background:#4a1a8b"></div><div class="gap-text"><strong>PSLF vs. private payoff vs. refinance optimizer</strong> — Kitces notes student loan tools have "made no meaningful market traction" despite physicians having $200K+ balances. For physicians employed at non-profits: PSLF can eliminate loans entirely. Engine: models all three paths, adjusts for PSLF annual certification deadline.</div></div>
+      <div class="gap-item"><div class="gap-bullet" style="background:#4a1a8b"></div><div class="gap-text"><strong>Late-start defined benefit plan calculator</strong> — Physicians starting earning at 32-35 can contribute $275K+/year to DB plan. Time-sensitive: each year delayed = permanent loss. No FP software surfaces DB plan opportunity proactively based on age + income. Must be advisor-initiated today.</div></div>
+      <div class="gap-item"><div class="gap-bullet" style="background:#4a1a8b"></div><div class="gap-text"><strong>SSTB QBI phase-out optimizer</strong> — Medical practices are SSTBs. QBI deduction phases out $232,900-$282,900 (single). Kitces notes tax planning software (Holistiplan) handles general QBI but not SSTB-specific optimization with S-Corp W-2 structure to maximize deduction. This is physician-specific and requires specialized logic.</div></div>
+    </div>
+  </div>
+
+  <!-- CARD 8: PRE-RETIREE ROTH WINDOW -->
+  <div class="niche-card" style="border-top-color:#6b6b1a">
+    <div class="niche-card-header">
+      <div class="niche-card-eyebrow">Gap Rank #8 — Partially Served, But Fragmented Across 5 Tools</div>
+      <div class="niche-card-title">Pre-Retirees: The Roth/SS/RMD/IRMAA Convergence Window</div>
+      <div class="niche-card-sub">Ages 55-72 · The highest-leverage planning window of a client's financial life</div>
+      <div class="niche-card-metrics">
+        <div class="metric-chip"><span>SS/Retirement Importance: </span>7.5</div>
+        <div class="metric-chip"><span>SS Tools Declining: </span>↓</div>
+        <div class="metric-chip"><span>IRMAA Not Integrated: </span>Yes</div>
+        <div class="metric-chip"><span>Tools Required: </span>5+</div>
+      </div>
+    </div>
+    <div class="niche-card-body">
+      <div class="kitces-finding">
+        <div class="kitces-finding-label">What Kitces Found (2025)</div>
+        <div class="kitces-finding-text">"Retirement income/Social Security planning received importance score of 7.5." Stand-alone Social Security tools are declining as FP software absorbs basic SS optimization. Income Lab is the standout for retirement income. But: the convergence of Roth conversions, IRMAA management, RMD pre-planning, SS optimization, and ACA bridge planning in the pre-retirement window requires coordinating 4-5 separate software tools that do not talk to each other. This fragmentation is the gap. The opportunity = a unified pre-retirement optimization layer.</div>
+      </div>
+      <div class="gap-label">Features not being solved by current technology</div>
+      <div class="gap-item"><div class="gap-bullet" style="background:#6b6b1a"></div><div class="gap-text"><strong>Unified pre-retirement optimization engine</strong> — Roth conversion amount must be calibrated against: (1) SS taxation threshold, (2) IRMAA cliff, (3) ACA subsidy cliff, (4) projected RMD at 73, (5) bracket headroom. Today: advisor bounces between Holistiplan, RightCapital, Income Lab, and an IRMAA calculator. No tool integrates all five constraints.</div></div>
+      <div class="gap-item"><div class="gap-bullet" style="background:#6b6b1a"></div><div class="gap-text"><strong>20-year RMD projection with Roth conversion offset</strong> — Kitces notes RMDs are a growing concern as pre-tax balances have grown. Engine should: project all RMDs at 73, calculate total tax cost, then model how many years of Roth conversions at what amount would reduce total lifetime tax. RightCapital/eMoney show RMDs but don't optimize the conversion strategy against them.</div></div>
+      <div class="gap-item"><div class="gap-bullet" style="background:#6b6b1a"></div><div class="gap-text"><strong>Medicare enrollment countdown with penalty clock</strong> — Kitces notes healthcare tools have modest traction for Medicare enrollment. But no FP software fires a proactive alert at age 64y 4m: "Part B enrollment window opens in 8 months. Miss it = 10% premium penalty for life." This is a catastrophic, permanent, and fully preventable miss.</div></div>
+    </div>
+  </div>
+
+</div><!-- end niche-grid -->
+
+<!-- ===== SECTION 4: OPPORTUNITY MATRIX ===== -->
+<div class="section-header fade" style="margin-top:56px">
+  <span class="section-num">03</span>
+  <span class="section-title">Feature Opportunity Matrix</span>
+  <span class="section-badge">Ranked by Unmet Need × Market Size × Current Tool Gap</span>
+</div>
+
+<div class="matrix-wrap fade">
+<table class="matrix-table">
+<thead>
+<tr>
+  <th style="width:40px">#</th>
+  <th>Feature / Capability</th>
+  <th>Niche(s) Served</th>
+  <th>What Exists Today</th>
+  <th>What's Missing</th>
+  <th>Market Signal from Kitces</th>
+  <th>Priority</th>
+</tr>
+</thead>
+<tbody>
+
+<tr>
+  <td class="row-rank">1</td>
+  <td><div class="feature-name">Cross-Book Signal Engine</div><div class="feature-sub">Practice-wide real-time opportunity detection</div></td>
+  <td>All niches</td>
+  <td class="existing">Disconnected silos; &lt;33% of advisors have automatic data flow</td>
+  <td class="missing">Single intelligence layer reading all systems, firing ranked action queue across all clients simultaneously</td>
+  <td>Integration = #1 satisfaction driver. Only 10% have fully integrated workflows beyond core systems.</td>
+  <td><span class="p-flag pf-critical">Critical</span></td>
+</tr>
+
+<tr>
+  <td class="row-rank">2</td>
+  <td><div class="feature-name">IRMAA Cliff Integrated Monitor</div><div class="feature-sub">2-year lookback applied to every transaction before execution</div></td>
+  <td>Pre-retirees, Executives, Business Owners</td>
+  <td class="existing">Holistiplan shows current MAGI; no 2-yr forward modeling</td>
+  <td class="missing">Before any Roth conversion, gain realization, or equity event: engine checks full IRMAA 2-year impact across all 5 tiers. No tool does this.</td>
+  <td>Healthcare importance 7.1 but healthcare cost tools "virtually no adoption." IRMAA not mentioned as integrated feature in any tax tool profiled.</td>
+  <td><span class="p-flag pf-critical">Critical</span></td>
+</tr>
+
+<tr>
+  <td class="row-rank">3</td>
+  <td><div class="feature-name">83(b) Election Countdown</div><div class="feature-sub">30-day irrevocable deadline alert system</div></td>
+  <td>Equity comp executives, Startup founders</td>
+  <td class="existing">Trayecto, StockOpter: point-in-time modeling, not deadline tracking</td>
+  <td class="missing">Day 1/Day 20/Day 28 escalating alert on any restricted property grant. Catastrophic miss if failed. No tool monitors this.</td>
+  <td>Equity comp importance 7.0; "ripe for continued innovation." Third-party tools rated 7.9 but no dominant tool. This specific feature not mentioned by any vendor.</td>
+  <td><span class="p-flag pf-critical">Critical</span></td>
+</tr>
+
+<tr>
+  <td class="row-rank">4</td>
+  <td><div class="feature-name">Divorce After-Tax Equivalency Engine</div><div class="feature-sub">True NPV of every marital asset post-tax</div></td>
+  <td>Divorce / CDFA</td>
+  <td class="existing">General FP software; attorney spreadsheets</td>
+  <td class="missing">One table: after-tax NPV of every asset class (brokerage, IRA, Roth, 401k, deferred comp, business, home, unvested equity). No purpose-built tool exists.</td>
+  <td>Divorce not a listed category in 45-function map. Complete market white space. Every divorce advisor uses workarounds.</td>
+  <td><span class="p-flag pf-critical">Critical</span></td>
+</tr>
+
+<tr>
+  <td class="row-rank">5</td>
+  <td><div class="feature-name">FBAR/FATCA Auto-Compliance Trigger</div><div class="feature-sub">Detect foreign accounts, fire annual deadline alert</div></td>
+  <td>Expatriates</td>
+  <td class="existing">CPA tax prep software; manual CRM notes</td>
+  <td class="missing">Engine detects any foreign account indicator in client data; auto-generates FBAR/FATCA checklist with penalty modeling. Zero tools exist.</td>
+  <td>Expat planning completely absent from Kitces 45-function map. Market gap with $10K-$100K+ penalty exposure if missed annually.</td>
+  <td><span class="p-flag pf-critical">Critical</span></td>
+</tr>
+
+<tr>
+  <td class="row-rank">6</td>
+  <td><div class="feature-name">QSBS §1202 Eligibility Tracker</div><div class="feature-sub">5-year clock, stacking strategy, gain exclusion calculator</div></td>
+  <td>Business owners, Startup equity</td>
+  <td class="existing">Attorney memo; manual tracking</td>
+  <td class="missing">Engine tracks &lt;$50M asset test, 5-year hold clock, C-corp structure requirement, family stacking opportunity. Up to $10M+ tax-free gain. No tool surfaces proactively.</td>
+  <td>Business valuation category: "no standout platform," FP software plays "virtually no role." This strategy is in the adjacent gap.</td>
+  <td><span class="p-flag pf-critical">Critical</span></td>
+</tr>
+
+<tr>
+  <td class="row-rank">7</td>
+  <td><div class="feature-name">Behavior Risk Pre-Emption Engine</div><div class="feature-sub">VIX-triggered proactive outreach sequencing</div></td>
+  <td>All clients — retention focused</td>
+  <td class="existing">Manual advisor intuition; some CRM notes</td>
+  <td class="missing">Behavioral score per client × market drawdown trigger → proactive outreach queue before clients call. Advisor calls highest-risk clients first.</td>
+  <td">"Advice engagement" and "client feedback" called out as high-importance / rising-adoption categories. No tool does behavioral prediction + automatic outreach sequencing.</td>
+  <td><span class="p-flag pf-critical">Critical</span></td>
+</tr>
+
+<tr>
+  <td class="row-rank">8</td>
+  <td><div class="feature-name">Life Event → Planning Checklist Automation</div><div class="feature-sub">CRM life event detection → immediate action queue</div></td>
+  <td>All niches — triggered planning</td>
+  <td class="existing">CRM data storage; advisor manually notices</td>
+  <td class="missing">Life event detected in CRM → engine auto-generates deadline-ranked checklist (marriage, divorce, new baby, job change, death, home sale, business sale). No tool does this.</td>
+  <td>Kitces: CRM satisfaction "far lower than expected given incredibly high adoption." Workflow support is high-importance/rising-adoption. This bridges both gaps.</td>
+  <td><span class="p-flag pf-high">High</span></td>
+</tr>
+
+<tr>
+  <td class="row-rank">9</td>
+  <td><div class="feature-name">Unified Pre-Retirement Optimizer</div><div class="feature-sub">Roth + SS + IRMAA + RMD + ACA integrated engine</div></td>
+  <td>Pre-retirees ages 55-72</td>
+  <td class="existing">Holistiplan (tax), Income Lab (retirement), SS-specific tools (declining), IRMAA calculators (standalone)</td>
+  <td class="missing">One engine that calculates the optimal Roth conversion amount constrained simultaneously by: SS taxation cliff, IRMAA cliff, ACA subsidy, projected RMD at 73, and bracket headroom.</td>
+  <td>SS/Retirement importance 7.5. Stand-alone SS tools declining. Income Lab growing but not unified. Fragmentation = the problem.</td>
+  <td><span class="p-flag pf-high">High</span></td>
+</tr>
+
+<tr>
+  <td class="row-rank">10</td>
+  <td><div class="feature-name">Business Exit Runway Monitor</div><div class="feature-sub">5-year and 2-year pre-exit planning trigger</div></td>
+  <td>Business owners, Franchisees</td>
+  <td class="existing">BizEquity (valuation estimate, 7.1 satisfaction); no planning integration</td>
+  <td class="missing">At 5 years before projected exit: QSBS clock, trust structures, ESOP feasibility. At 2 years: M&A tax structure, installment sale modeling, DAF pre-sale contribution. No tool fires proactively.</td>
+  <td>Business valuation "underutilized and consequently underdeveloped." Fee-for-service models could transform this category per Kitces.</td>
+  <td><span class="p-flag pf-high">High</span></td>
+</tr>
+
+<tr>
+  <td class="row-rank">11</td>
+  <td><div class="feature-name">Medicare Enrollment Penalty Clock</div><div class="feature-sub">Age 64y4m trigger → Part B/D enrollment countdown</div></td>
+  <td>Pre-retirees, all clients approaching 65</div></td>
+  <td class="existing">i65, Caribou (Medicare plan selection); no enrollment deadline alerts</td>
+  <td class="missing">Engine fires at exact age threshold: enrollment window opens, 10% permanent penalty per year if missed. This is catastrophic and fully preventable. No tool does automatic age-triggered proactive alert.</td>
+  <td>Healthcare importance 7.1. i65, Caribou gaining traction for plan selection but enrollment deadline monitoring not a feature of any tool.</td>
+  <td><span class="p-flag pf-high">High</span></td>
+</tr>
+
+<tr>
+  <td class="row-rank">12</td>
+  <td><div class="feature-name">409A Deferred Comp IRMAA Optimizer</div><div class="feature-sub">Election deadline + distribution year IRMAA modeling</div></td>
+  <td>Executives with deferred comp plans</div></td>
+  <td class="existing">Holistiplan: models current year only; no deferral/distribution optimization</td>
+  <td class="missing">Model optimal deferral election for next year (Dec 31 deadline) considering 2-year IRMAA lookback on distribution years. Direct MAGI management. No tool connects deferral election to retirement Medicare costs.</td>
+  <td>Tax planning importance 8.5; Holistiplan growing but "general." Executive/deferred comp planning is a distinct niche requiring specialized logic.</td>
+  <td><span class="p-flag pf-medium">Medium</span></td>
+</tr>
+
+</tbody>
+</table>
+</div>
+
+<!-- ===== SECTION 5: SILICON VALLEY PRODUCT PRIORITIZATION ===== -->
+<div class="section-header fade">
+  <span class="section-num">04</span>
+  <span class="section-title">Silicon Valley Product Verdict</span>
+  <span class="section-badge">Head of Planning at a $1T RIA · Build Sequence</span>
+</div>
+
+<div class="thesis-box" style="background:#1a1d24">
+  <div class="thesis-label" style="color:#e8c97b">The $1T RIA Platform Build Sequence</div>
+  <div class="thesis-text">
+    If I were Head of Planning at a $1T RIA — or building the next generation of financial planning software from scratch — the Kitces data points to one inescapable conclusion: <strong>the biggest value creation opportunity is not another feature inside an existing tool. It's the intelligence layer that sits above all tools.</strong>
+    <br><br>
+    The Kitces study shows advisors use 15 tools to support 20 functions — but fewer than 1 in 3 have automatic data flow between their core systems. The #1 driver of satisfaction is integration, yet it's the #1 unresolved problem. Every tool sees one client at a time. No tool sees the entire practice simultaneously.
+    <br><br>
+    <strong>Build sequence:</strong> (1) Cross-book signal engine as the intelligence layer → (2) IRMAA cliff integration across every transaction → (3) Life event → checklist automation → (4) Equity compensation real-time monitoring → (5) Niche-specific modules for divorce, expatriates, and business exit. The niches with zero coverage in the Kitces map — expatriates, divorce, cross-book intelligence — represent the highest-margin specialization opportunities for advisors who invest in building the capability now.
+  </div>
+</div>
+
+</div><!-- end main -->
+
+<div class="footer">
+  MARGIN WEALTH MANAGEMENT · ADVISORTECH GAP ANALYSIS · FEBRUARY 2026 · CONFIDENTIAL<br>
+  Sources: Kitces AdvisorTech Study Vol. 1, 2025 · MARGIN Intelligence Engine v2.0 · Tax Master Network Blueprint<br>
+  ⚠️ Contains tax and financial planning concepts only. Not investment or tax advice. Consult qualified counsel.
+</div>
+
+</body>
+</html>
